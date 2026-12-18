@@ -16,6 +16,5 @@
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=Yumeiina&limit=5&theme=dark&combine_all_yearly_contributions=true)<br/><br/>
 
-[![](https://komarev.com/ghpvc/?username=Yumeiina&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
